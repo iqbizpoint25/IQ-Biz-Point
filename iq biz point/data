@@ -1,0 +1,33 @@
+<!-- Team Section -->
+            <div class="team-section">
+                <h2 class="section-title">Meet Our Team</h2>
+                
+                <div class="team-grid">
+                    <div class="team-card">
+                        <img src="https://scontent.fcmb3-2.fna.fbcdn.net/v/t39.30808-1/548727799_787963230313117_3097546407988705869_n.jpg?stp=dst-jpg_s160x160_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGTWASPr6pt9zXeUwRkJQBzBY2wt26lde8FjbC3bqV179evJbr8BZxGBJ93EnQTmf590ksJ2UGK9VIqYibcAX4v&_nc_ohc=zji1qzcu5ZAQ7kNvwFZWCb4&_nc_oc=Adkpl2dsEpu-MSHOaROiXyR9O6d4-xnVaMCsr6gj_rMrgdM9XCH6IB9udYOsJPAYjIQbf_NQ36oiCeC3oDrSoPhZ&_nc_zt=24&_nc_ht=scontent.fcmb3-2.fna&_nc_gid=j_aH3MNCvxzUNHXbWw2pLg&oh=00_Afb0Mxt_hxjHf0UldzCUX1ZUg2BkMZ_q7IRWVNFBpgKrEQ&oe=68DB0A5B" alt="IQBiz Point" class="team-avatar">
+                        <h3 class="team-name">Vidusha Nisal</h3>
+                        <p class="team-role">Media</p>
+                        <p class="team-bio">Technology enthusiast with 10+ years of experience in web development.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="https://scontent.fcmb3-2.fna.fbcdn.net/v/t39.30808-1/548727799_787963230313117_3097546407988705869_n.jpg?stp=dst-jpg_s160x160_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGTWASPr6pt9zXeUwRkJQBzBY2wt26lde8FjbC3bqV179evJbr8BZxGBJ93EnQTmf590ksJ2UGK9VIqYibcAX4v&_nc_ohc=zji1qzcu5ZAQ7kNvwFZWCb4&_nc_oc=Adkpl2dsEpu-MSHOaROiXyR9O6d4-xnVaMCsr6gj_rMrgdM9XCH6IB9udYOsJPAYjIQbf_NQ36oiCeC3oDrSoPhZ&_nc_zt=24&_nc_ht=scontent.fcmb3-2.fna&_nc_gid=j_aH3MNCvxzUNHXbWw2pLg&oh=00_Afb0Mxt_hxjHf0UldzCUX1ZUg2BkMZ_q7IRWVNFBpgKrEQ&oe=68DB0A5B" alt="IQBiz Point" class="team-avatar">
+                        <h3 class="team-name">Jane Smith</h3>
+                        <p class="team-role">Design Expert</p>
+                        <p class="team-bio">Creative designer specializing in user experience and digital interfaces.</p>
+                    </div>
+
+                    <div class="team-card">
+                        <img src="https://scontent.fcmb3-2.fna.fbcdn.net/v/t39.30808-1/548727799_787963230313117_3097546407988705869_n.jpg?stp=dst-jpg_s160x160_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGTWASPr6pt9zXeUwRkJQBzBY2wt26lde8FjbC3bqV179evJbr8BZxGBJ93EnQTmf590ksJ2UGK9VIqYibcAX4v&_nc_ohc=zji1qzcu5ZAQ7kNvwFZWCb4&_nc_oc=Adkpl2dsEpu-MSHOaROiXyR9O6d4-xnVaMCsr6gj_rMrgdM9XCH6IB9udYOsJPAYjIQbf_NQ36oiCeC3oDrSoPhZ&_nc_zt=24&_nc_ht=scontent.fcmb3-2.fna&_nc_gid=j_aH3MNCvxzUNHXbWw2pLg&oh=00_Afb0Mxt_hxjHf0UldzCUX1ZUg2BkMZ_q7IRWVNFBpgKrEQ&oe=68DB0A5B" alt="IQBiz Point" class="team-avatar">
+                        <h3 class="team-name">Mike Wilson</h3>
+                        <p class="team-role">Developer</p>
+                        <p class="team-bio">Full-stack developer passionate about modern web technologies.</p>
+                    </div>
+
+                     <div class="team-card">
+                        <img src="https://scontent.fcmb3-2.fna.fbcdn.net/v/t39.30808-1/548727799_787963230313117_3097546407988705869_n.jpg?stp=dst-jpg_s160x160_tt6&_nc_cat=110&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeGTWASPr6pt9zXeUwRkJQBzBY2wt26lde8FjbC3bqV179evJbr8BZxGBJ93EnQTmf590ksJ2UGK9VIqYibcAX4v&_nc_ohc=zji1qzcu5ZAQ7kNvwFZWCb4&_nc_oc=Adkpl2dsEpu-MSHOaROiXyR9O6d4-xnVaMCsr6gj_rMrgdM9XCH6IB9udYOsJPAYjIQbf_NQ36oiCeC3oDrSoPhZ&_nc_zt=24&_nc_ht=scontent.fcmb3-2.fna&_nc_gid=j_aH3MNCvxzUNHXbWw2pLg&oh=00_Afb0Mxt_hxjHf0UldzCUX1ZUg2BkMZ_q7IRWVNFBpgKrEQ&oe=68DB0A5B" alt="IQBiz Point" class="team-avatar">
+                        <h3 class="team-name">Mike Wilson</h3>
+                        <p class="team-role">Developer</p>
+                        <p class="team-bio">Full-stack developer passionate about modern web technologies.</p>
+                    </div>
+                </div>
